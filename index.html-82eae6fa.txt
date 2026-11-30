@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e7c6b">
+<title>محمود ماضي — بورتفوليو حالات طب الأسنان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   شكل الموقع — مش محتاج تعدّل هنا إلا لو عايز تغيّر الألوان
+   ============================================================ */
+:root{
+  --ink:#0f1d24;
+  --ink-2:#2b3d46;
+  --muted:#65777f;
+  --line:#e3e9e8;
+  --bg:#f6f7f5;
+  --card:#fff;
+  --accent:#0e7c6b;
+  --accent-ink:#0a5a4d;
+  --accent-soft:#e6f4f0;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(15,29,36,.04), 0 10px 28px rgba(15,29,36,.06);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  font-size:16px; line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+body.locked{overflow:hidden}
+a{color:inherit; text-decoration:none}
+img{max-width:100%; display:block}
+code{font-family:ui-monospace,Menlo,Consolas,monospace; background:#eef2f1; padding:.1em .4em; border-radius:6px; font-size:.9em; direction:ltr; display:inline-block}
+h1,h2,h3{margin:0; line-height:1.35; letter-spacing:-.01em}
+
+/* ---------------- الشريط العلوي ---------------- */
+.topbar{
+  position:sticky; top:0; z-index:30;
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:12px clamp(16px,4vw,40px);
+  background:rgba(255,255,255,.86); backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex; align-items:center; gap:10px; min-width:0}
+.brand-mark{
+  width:38px; height:38px; border-radius:12px; flex:none;
+  display:grid; place-items:center;
+  background:linear-gradient(145deg,var(--accent),#12a08a); color:#fff;
+  font-weight:700; font-size:15px;
+}
+.brand-text{display:flex; flex-direction:column; line-height:1.25; min-width:0}
+.brand-text strong{font-size:15px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.brand-text small{color:var(--muted); font-size:11.5px}
+.topnav{display:flex; gap:6px; flex:none}
+.topnav a{
+  font-size:13.5px; color:var(--ink-2); padding:7px 12px; border-radius:999px;
+  border:1px solid transparent;
+}
+.topnav a:hover{background:var(--accent-soft); color:var(--accent-ink); border-color:#cfe9e3}
+
+/* ---------------- الحاوية ---------------- */
+main{max-width:1080px; margin:0 auto; padding:clamp(20px,4vw,40px) clamp(16px,4vw,40px) 64px}
+.eyebrow{
+  margin:0 0 6px; font-size:11.5px; font-weight:700; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--accent);
+}
+
+/* ---------------- الهيرو ---------------- */
+.hero{
+  position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto;
+  gap:clamp(18px,4vw,44px); align-items:center; overflow:hidden;
+  padding:clamp(26px,4vw,46px) clamp(20px,4vw,42px);
+  background:radial-gradient(130% 130% at 100% 0%, #ffffff 0%, #fcfdfc 42%, #f2f6f4 100%);
+  border:1px solid var(--line); border-radius:28px; box-shadow:var(--shadow);
+}
+.hero::before{
+  content:""; position:absolute; inset-inline:0; top:0; height:3px;
+  background:linear-gradient(270deg,var(--accent),#4bb9a2 42%,#e6d7c0 100%);
+}
+.hero::after{
+  content:""; position:absolute; inset-inline-end:-70px; bottom:-110px;
+  width:300px; height:300px; border-radius:50%; border:1px solid #e8efed;
+}
+.hero-text{position:relative; z-index:1; min-width:0}
+.hero-name{
+  font-family:"Tajawal","Noto Sans Arabic",Tahoma,sans-serif;
+  font-size:clamp(32px,5.2vw,52px); font-weight:800; letter-spacing:-.02em; margin:2px 0 0;
+}
+.hero-name-en{
+  display:block; margin:4px 0 0; font-size:12px; font-weight:600;
+  letter-spacing:.22em; text-transform:uppercase; color:var(--muted); text-align:inherit;
+}
+.hero-tagline{
+  margin:10px 0 0; font-family:"Amiri","Noto Naskh Arabic",Georgia,serif;
+  font-size:clamp(16px,2.1vw,20px); color:var(--accent-ink); line-height:1.7;
+}
+.hero-rule{width:54px; height:2px; background:var(--accent); border-radius:2px; margin:16px 0 12px}
+.hero-title{margin:0; font-size:15px; color:var(--ink-2); font-weight:700}
+.hero-sub{margin:2px 0 0; font-size:13.5px; color:var(--muted)}
+.hero-bio{margin:12px 0 0; font-size:14px; color:var(--ink-2); max-width:54ch}
+.hero-contact{margin:12px 0 0; font-size:13.5px; color:var(--accent-ink); font-weight:700}
+.hero-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:20px}
+.btn.ghost{background:#fff; color:var(--accent-ink); border:1px solid #cfe4df}
+.btn.ghost:hover{background:var(--accent-soft)}
+.stats{display:flex; flex-wrap:wrap; gap:8px; margin-top:20px}
+.stats span{
+  display:inline-flex; align-items:baseline; gap:6px;
+  background:#fff; border:1px solid var(--line); border-radius:999px;
+  padding:6px 13px; font-size:12.5px; color:var(--muted);
+}
+.stats b{font-size:16px; color:var(--ink); font-weight:800}
+
+/* صورة الهيرو — شكل قوس عيادة */
+.portrait{position:relative; z-index:1; text-align:center; flex:none}
+.portrait-frame{
+  width:clamp(148px,20vw,196px); aspect-ratio:3/4; overflow:hidden;
+  border-radius:200px 200px 18px 18px;
+  background:linear-gradient(160deg,var(--accent-soft),#f3ede3);
+  border:1px solid #d5e6e1; display:grid; place-items:center;
+  box-shadow:0 14px 34px rgba(14,124,107,.12);
+}
+.portrait-frame img{width:100%; height:100%; object-fit:cover}
+.photo-fallback{font-family:"Tajawal",Tahoma,sans-serif; font-size:clamp(30px,5vw,44px); font-weight:800; color:var(--accent-ink); letter-spacing:.02em}
+.portrait-cap{margin:10px 0 0; font-size:11.5px; color:var(--muted); letter-spacing:.04em}
+
+/* ---------------- بلوكات ---------------- */
+.block{margin-top:clamp(28px,4vw,44px)}
+.block-head{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:14px; flex-wrap:wrap}
+.block-head h2{font-size:19px; font-weight:800}
+.block-head p{margin:0; font-size:13px; color:var(--muted)}
+
+/* ---------------- كروت الأقسام ---------------- */
+.sec-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(216px,1fr)); gap:14px}
+.sec-card{
+  position:relative; display:flex; flex-direction:column; gap:3px;
+  padding:18px 18px 15px; background:var(--card);
+  border:1px solid var(--line); border-radius:var(--radius);
+  transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.sec-card:hover{transform:translateY(-2px); box-shadow:var(--shadow); border-color:#cfe4df}
+.sec-index{
+  position:absolute; inset-inline-end:18px; top:13px;
+  font-family:"Tajawal",Tahoma,sans-serif; font-size:12px; font-weight:800;
+  letter-spacing:.1em; color:#c1d2ce;
+}
+.sec-en{font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); direction:ltr; text-align:right}
+.sec-ar{font-size:17px; font-weight:800; margin-top:2px}
+.sec-desc{font-size:12.5px; color:var(--muted); line-height:1.6}
+.sec-go{margin-top:10px; font-size:12.5px; font-weight:700; color:var(--accent-ink)}
+
+/* ---------------- كروت الحالات ---------------- */
+.case-list{display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px}
+.case-card{
+  display:flex; gap:14px; padding:12px; background:var(--card);
+  border:1px solid var(--line); border-radius:var(--radius);
+  transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.case-card:hover{transform:translateY(-2px); box-shadow:var(--shadow); border-color:#cfe4df}
+.thumb{
+  width:104px; aspect-ratio:4/3; flex:none; border-radius:12px; overflow:hidden;
+  background:#eef2f1; display:grid; place-items:center;
+}
+.thumb img{width:100%; height:100%; object-fit:cover}
+.thumb-empty{font-size:11px; color:var(--muted); text-align:center; padding:6px}
+.case-body{display:flex; flex-direction:column; gap:3px; min-width:0; flex:1}
+.case-top{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.case-top b{font-size:15.5px; font-weight:800}
+.tag{
+  font-size:10.5px; font-weight:700; color:var(--accent-ink);
+  background:var(--accent-soft); border-radius:999px; padding:2px 9px;
+}
+.case-meta{font-size:11.5px; color:var(--muted)}
+.case-diag{
+  font-size:12.5px; color:var(--ink-2); line-height:1.65;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+}
+.case-foot{font-size:11px; color:var(--muted); margin-top:auto; padding-top:4px}
+
+/* ---------------- رأس الصفحات ---------------- */
+.crumbs{display:flex; align-items:center; gap:7px; font-size:12px; color:var(--muted); margin-bottom:14px; flex-wrap:wrap}
+.crumbs a{color:var(--accent-ink)}
+.crumbs b{color:var(--ink); font-weight:700}
+.page-head{margin-bottom:20px}
+.page-head h1{font-size:clamp(24px,3.6vw,32px); font-weight:800}
+.page-sub{margin:4px 0 0; font-size:14px; color:var(--ink-2)}
+.page-count{margin:6px 0 0; font-size:12.5px; color:var(--muted)}
+.case-head{padding-bottom:14px; border-bottom:1px solid var(--line)}
+
+/* ---------------- صفحة الحالة ---------------- */
+.case-layout{display:grid; grid-template-columns:minmax(0,340px) minmax(0,1fr); gap:clamp(18px,3vw,32px); align-items:start}
+.case-fields{
+  margin:0; background:var(--card); border:1px solid var(--line);
+  border-radius:var(--radius); padding:6px 18px; box-shadow:var(--shadow);
+}
+.field{padding:12px 0; border-bottom:1px solid var(--line)}
+.field:last-child{border-bottom:0}
+.field dt{font-size:11.5px; font-weight:800; color:var(--accent); letter-spacing:.04em; margin-bottom:3px}
+.field dd{margin:0; font-size:13.5px; color:var(--ink-2); line-height:1.8}
+.field ol{margin:0; padding-inline-start:18px}
+.field li{margin:2px 0}
+.gal-title{font-size:15px; font-weight:800; margin:0 0 12px}
+.gal-title small{color:var(--muted); font-weight:600; font-size:12px}
+.photo-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:12px}
+.photo{
+  margin:0; background:var(--card); border:1px solid var(--line); border-radius:14px;
+  overflow:hidden; cursor:zoom-in; transition:transform .16s ease, box-shadow .16s ease;
+}
+.photo:hover{transform:translateY(-2px); box-shadow:var(--shadow)}
+.photo img{width:100%; aspect-ratio:4/3; object-fit:cover; background:#eef2f1}
+.photo figcaption{
+  display:flex; align-items:center; gap:7px; padding:7px 10px 8px;
+  font-size:11.5px; color:var(--ink-2); line-height:1.5;
+}
+.ph-n{
+  flex:none; width:18px; height:18px; border-radius:6px; display:grid; place-items:center;
+  background:var(--accent-soft); color:var(--accent-ink); font-size:10.5px; font-weight:800;
+}
+.case-nav{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+  font-size:13px; font-weight:700; color:var(--accent-ink);
+}
+.case-nav .up{color:var(--muted); font-weight:600}
+.case-nav a:hover{text-decoration:underline}
+
+/* ---------------- حالات فاضية / أخطاء ---------------- */
+.empty{
+  background:var(--card); border:1px dashed #cfdcd9; border-radius:var(--radius);
+  padding:32px 22px; text-align:center; color:var(--ink-2);
+}
+.empty b{display:block; font-size:16px; margin-bottom:6px}
+.empty p{margin:0 0 14px; font-size:13px; color:var(--muted)}
+.empty.small{padding:20px}
+.btn{
+  display:inline-block; padding:9px 18px; border-radius:999px;
+  background:var(--accent); color:#fff; font-size:13px; font-weight:700;
+}
+.btn:hover{background:var(--accent-ink)}
+
+/* ---------------- عارض الصور ---------------- */
+.lightbox{
+  position:fixed; inset:0; z-index:60; display:grid;
+  grid-template-columns:auto 1fr auto; align-items:center; gap:8px;
+  padding:18px; background:rgba(8,17,21,.93);
+}
+.lightbox[hidden]{display:none}
+.lb-figure{margin:0; display:flex; flex-direction:column; align-items:center; gap:10px; min-width:0}
+.lb-figure img{max-height:80vh; max-width:100%; object-fit:contain; border-radius:10px}
+.lb-figure figcaption{color:#dfe9e7; font-size:13px; text-align:center}
+.lb-close{
+  position:absolute; top:12px; inset-inline-start:16px;
+  background:none; border:0; color:#fff; font-size:30px; line-height:1; cursor:pointer; opacity:.8;
+}
+.lb-nav{
+  background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18);
+  color:#fff; width:42px; height:42px; border-radius:50%; font-size:24px;
+  cursor:pointer; display:grid; place-items:center; line-height:1;
+}
+.lb-nav:hover{background:rgba(255,255,255,.2)}
+
+/* ---------------- الفوتر ---------------- */
+.site-footer{
+  border-top:1px solid var(--line); background:#fff;
+  padding:22px clamp(16px,4vw,40px) 34px; text-align:center;
+}
+.site-footer p{margin:0 auto; max-width:60ch; font-size:12.5px; color:var(--muted)}
+.site-footer .tiny{margin-top:6px; font-size:11px; color:#9aa8ac}
+
+/* ---------------- الموبايل ---------------- */
+@media (max-width:860px){
+  .case-layout{grid-template-columns:1fr}
+  .hero{grid-template-columns:1fr; text-align:center; justify-items:center}
+  .portrait{order:-1}
+  .hero-rule{margin-inline:auto}
+  .hero-bio{max-width:100%}
+  .stats{justify-content:center}
+  .case-list{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:15.5px}
+  .topnav a{font-size:12.5px; padding:6px 9px}
+  .sec-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px}
+  .sec-card{padding:14px 14px 12px}
+  .sec-count{inset-inline-start:14px; top:10px; font-size:18px}
+  .photo-grid{grid-template-columns:repeat(2,1fr); gap:8px}
+  .photo figcaption{font-size:10.5px; padding:6px 7px 7px}
+  .thumb{width:88px}
+  .lb-nav{width:36px; height:36px; font-size:20px}
+  .lb-close{font-size:26px}
+}
+
+/* ---------------- الطباعة ---------------- */
+@media print{
+  .topbar,.topnav,.site-footer,.case-nav,.lb-close,.lb-nav{display:none}
+  body{background:#fff}
+  .photo{break-inside:avoid}
+}
+
+/* ---------------- بوابة الكود ---------------- */
+.gate{min-height:58vh; display:flex; justify-content:center; align-items:center; padding:20px 0}
+.gate-card{
+  flex:0 1 430px; width:100%; min-width:0; max-width:430px; background:#fff; border:1px solid var(--line);
+  border-radius:26px; box-shadow:var(--shadow); padding:30px 26px 24px; text-align:center;
+}
+.gate-mark{
+  width:58px; height:58px; border-radius:19px; margin:0 auto 16px; display:grid; place-items:center;
+  background:linear-gradient(145deg,var(--accent),#12a08a); color:#fff;
+  font-family:"Tajawal",Tahoma,sans-serif; font-weight:800; font-size:21px;
+}
+.gate-card h1{font-size:21px; font-weight:800}
+.gate-card .gate-sub{margin:6px 0 0; font-size:13px; color:var(--muted)}
+.gate-form{display:flex; gap:8px; margin-top:20px}
+.gate-form input{
+  flex:1; min-width:0; padding:12px 14px; border:1px solid var(--line); border-radius:12px;
+  font:inherit; font-size:15px; text-align:center; letter-spacing:.18em; background:var(--bg); color:var(--ink);
+}
+.gate-form input:focus{outline:2px solid #c3e6dd; border-color:var(--accent); background:#fff}
+.gate-form button{
+  padding:12px 22px; border:0; border-radius:12px; background:var(--accent); color:#fff;
+  font:inherit; font-size:14px; font-weight:700; cursor:pointer;
+}
+.gate-form button:hover{background:var(--accent-ink)}
+.gate-error{margin:10px 0 0; font-size:12.5px; color:#b3261e; min-height:1.2em}
+.gate-note{margin:14px 0 0; font-size:11.5px; color:#96a5a9; line-height:1.75}
+
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" id="brandMark">م</span>
+    <span class="brand-text">
+      <strong id="brandName">بورتفوليو الحالات</strong>
+      <small id="brandSub">طب أسنان</small>
+    </span>
+  </a>
+  <nav class="topnav">
+    <a href="#/">الرئيسية</a>
+    <a href="#/all">كل الحالات</a>
+  </nav>
+</header>
+
+<main id="app"></main>
+
+<footer class="site-footer">
+  <p>بورتفوليو شخصي لعرض شغل الحالات. بيانات المرضى بكود مختصر، من غير أسماء أو أرقام تليفونات أو عناوين.</p>
+  <p class="tiny"><span id="footName">—</span> · <span id="updated">—</span></p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="إغلاق">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="السابق">‹</button>
+  <figure class="lb-figure">
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="التالي">›</button>
+</div>
+
+<script src="data.js"></script>
+<script>
+/* ============================================================
+   محرك الموقع — مش محتاج تعدّل هنا
+   بيقرأ البيانات من data.js ويرسم الصفحات
+   ============================================================ */
+(function () {
+  "use strict";
+
+  var DATA = window.PORTFOLIO || {};
+  var profile = DATA.profile || {};
+  var sections = DATA.sections || [];
+  var ACCESS = DATA.access || {};
+  var CODE = String(ACCESS.code || "").trim();
+  var KEY = "portfolio-unlocked";
+  var app = document.getElementById("app");
+
+  /* --- تجهيز الحالات --- */
+  var cases = (DATA.cases || []).map(function (c) {
+    var dir = c.folder || ("images/" + c.section + "/");
+    var photos = (c.photos || []).map(function (p) {
+      var f = p.file || "";
+      var absolute = /^(https?:|data:|\/|\.\.?\/)/i.test(f);
+      return { src: absolute ? f : dir + f, label: p.label || "" };
+    });
+    return {
+      id: c.id, section: c.section, code: c.code || c.id,
+      age: c.age, sex: c.sex, date: c.date,
+      complaint: c.complaint || "", history: c.history || "",
+      diagnosis: c.diagnosis || "", treatment: c.treatment || [],
+      notes: c.notes || "", photos: photos, dir: dir
+    };
+  });
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (m) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
+    });
+  }
+  function sectionById(id) {
+    for (var i = 0; i < sections.length; i++) if (sections[i].id === id) return sections[i];
+    return { id: id, en: id, ar: id, desc: "" };
+  }
+  function casesIn(id) {
+    return cases.filter(function (c) { return c.section === id; });
+  }
+  function initials(name) {
+    var t = String(name || "").trim();
+    return t.charAt(0) || "م";
+  }
+  function metaLine(c) {
+    var bits = [];
+    if (c.age) bits.push(c.age + " سنة");
+    if (c.sex) bits.push(c.sex);
+    if (c.date) bits.push(c.date);
+    return bits.join(" · ");
+  }
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+
+  /* ------------------------------ الهيدر والفوتر ------------------------------ */
+  document.getElementById("brandName").textContent = profile.name || "بورتفوليو الحالات";
+  document.getElementById("brandSub").textContent = profile.yearLabel || "بورتفوليو حالات";
+  document.getElementById("brandMark").textContent = initials(profile.name);
+  document.getElementById("footName").textContent =
+    (profile.name || "") + (profile.nameEn ? " · " + profile.nameEn : "");
+  document.getElementById("updated").textContent = profile.updated || "";
+
+  /* ------------------------------ بوابة الكود ------------------------------ */
+  function unlocked() {
+    if (!CODE) return true;
+    try { return sessionStorage.getItem(KEY) === "1"; } catch (e) { return true; }
+  }
+  function unlock() {
+    try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
+  }
+  function renderGate() {
+    app.innerHTML = '' +
+      '<div class="gate">' +
+        '<div class="gate-card">' +
+          '<div class="gate-mark">' + esc(initials(profile.name)) + '</div>' +
+          '<h1>الموقع ده خاص</h1>' +
+          '<p class="gate-sub">اكتب الكود اللي صاحب الموقع بعتهولك.</p>' +
+          '<form class="gate-form" id="gateForm" autocomplete="off">' +
+            '<input id="gateInput" type="password" inputmode="text" placeholder="الكود" aria-label="الكود" autofocus>' +
+            '<button type="submit">دخول</button>' +
+          '</form>' +
+          '<p class="gate-error" id="gateError"></p>' +
+          '<p class="gate-note">الكود ده حماية خفيفة بس، مش تأمين حقيقي.</p>' +
+        '</div>' +
+      '</div>';
+    var form = document.getElementById("gateForm");
+    var input = document.getElementById("gateInput");
+    var err = document.getElementById("gateError");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (input.value.trim() === CODE) { unlock(); route(); }
+      else { err.textContent = "الكود غلط، جرّب تاني."; input.value = ""; input.focus(); }
+    });
+    if (input) input.focus();
+  }
+
+  /* ----------------------------- الصفحة الرئيسية ----------------------------- */
+  function renderHome() {
+    var totalPhotos = cases.reduce(function (n, c) { return n + c.photos.length; }, 0);
+    var cards = sections.map(function (s, i) {
+      var n = casesIn(s.id).length;
+      return '' +
+        '<a class="sec-card" href="#/' + esc(s.id) + '">' +
+          '<span class="sec-index">' + pad2(i + 1) + '</span>' +
+          '<span class="sec-en">' + esc(s.en) + '</span>' +
+          '<span class="sec-ar">' + esc(s.ar) + '</span>' +
+          '<span class="sec-desc">' + esc(s.desc) + '</span>' +
+          '<span class="sec-go">' + (n ? n + ' حالة ‹' : "لسه فاضي ‹") + '</span>' +
+        '</a>';
+    }).join("");
+
+    app.innerHTML = '' +
+      '<section class="hero">' +
+        '<div class="hero-text">' +
+          '<p class="eyebrow">بورتفوليو إكلينيكي · ' + esc(profile.updated || "") + '</p>' +
+          '<h1 class="hero-name">' + esc(profile.name || "اسمك هنا") + '</h1>' +
+          (profile.nameEn ? '<span class="hero-name-en">' + esc(profile.nameEn) + '</span>' : "") +
+          (profile.tagline ? '<p class="hero-tagline">' + esc(profile.tagline) + '</p>' : "") +
+          '<div class="hero-rule"></div>' +
+          '<p class="hero-title">' + esc(profile.title || "") + '</p>' +
+          '<p class="hero-sub">' + esc(profile.faculty || "") + '</p>' +
+          (profile.bio ? '<p class="hero-bio">' + esc(profile.bio) + '</p>' : "") +
+          '<div class="hero-actions">' +
+            '<a class="btn" href="#/all">شوف كل الحالات</a>' +
+            '<a class="btn ghost" href="#/" data-scroll="sections">الأقسام</a>' +
+          '</div>' +
+          '<div class="stats">' +
+            '<span><b>' + cases.length + '</b> حالة</span>' +
+            '<span><b>' + sections.length + '</b> أقسام</span>' +
+            '<span><b>' + totalPhotos + '</b> صورة</span>' +
+          '</div>' +
+          (profile.contact ? '<p class="hero-contact">' + esc(profile.contact) + '</p>' : "") +
+        '</div>' +
+        '<div class="portrait">' +
+          '<div class="portrait-frame">' +
+            (profile.photo
+              ? '<img src="' + esc(profile.photo) + '" alt="' + esc(profile.name) + '" data-fallback="1">'
+              : '<span class="photo-fallback">' + esc(initials(profile.name)) + '</span>') +
+          '</div>' +
+          (profile.yearLabel ? '<p class="portrait-cap">' + esc(profile.yearLabel) + '</p>' : "") +
+        '</div>' +
+      '</section>' +
+      '<section class="block" id="sections">' +
+        '<div class="block-head"><h2>الأقسام</h2><p>اضغط على القسم تشوف حالاته.</p></div>' +
+        '<div class="sec-grid">' + cards + '</div>' +
+      '</section>' +
+      '<section class="block">' +
+        '<div class="block-head"><h2>آخر الحالات</h2><p>أحدث الحالات المضافة.</p></div>' +
+        '<div class="case-list">' + cases.slice().reverse().slice(0, 4).map(caseCard).join("") + '</div>' +
+      '</section>';
+
+    bindThumbs();
+    var sc = app.querySelector("[data-scroll]");
+    if (sc) sc.addEventListener("click", function (e) {
+      e.preventDefault();
+      var el = document.getElementById("sections");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  /* ----------------------------- كارت حالة ----------------------------- */
+  function caseCard(c) {
+    var s = sectionById(c.section);
+    var thumb = c.photos.length ? c.photos[0].src : "";
+    return '' +
+      '<a class="case-card" href="#/' + esc(c.section) + '/' + esc(c.id) + '">' +
+        '<span class="thumb">' +
+          (thumb
+            ? '<img src="' + esc(thumb) + '" alt="' + esc(c.code) + '" loading="lazy" data-fallback="1">'
+            : '<span class="thumb-empty">مفيش صور</span>') +
+        '</span>' +
+        '<span class="case-body">' +
+          '<span class="case-top"><b>' + esc(c.code) + '</b><span class="tag">' + esc(s.ar) + '</span></span>' +
+          '<span class="case-meta">' + esc(metaLine(c)) + '</span>' +
+          '<span class="case-diag">' + esc(c.diagnosis || c.complaint) + '</span>' +
+          '<span class="case-foot">' + c.photos.length + ' صورة</span>' +
+        '</span>' +
+      '</a>';
+  }
+
+  /* ----------------------------- صفحة قسم ----------------------------- */
+  function renderSection(id) {
+    var s = sectionById(id);
+    var list = casesIn(id);
+    app.innerHTML = '' +
+      '<nav class="crumbs"><a href="#/">الرئيسية</a><span>/</span><b>' + esc(s.ar) + '</b></nav>' +
+      '<section class="page-head">' +
+        '<p class="eyebrow">' + esc(s.en) + '</p>' +
+        '<h1>' + esc(s.ar) + '</h1>' +
+        '<p class="page-sub">' + esc(s.desc) + '</p>' +
+        '<p class="page-count">' + (list.length ? list.length + ' حالة' : 'لسه مفيش حالات في القسم ده') + '</p>' +
+      '</section>' +
+      (list.length
+        ? '<div class="case-list">' + list.map(caseCard).join("") + '</div>'
+        : '<div class="empty"><b>القسم لسه فاضي</b><p>أضف أول حالة من ملف <code>data.js</code>: خلي <code>section: "' + esc(id) + '"</code> وحط الصور في فولدر <code>images/' + esc(id) + '/</code>.</p><a class="btn" href="#/">رجوع للرئيسية</a></div>');
+    bindThumbs();
+  }
+
+  /* ----------------------------- صفحة حالة ----------------------------- */
+  function renderCase(sectionId, caseId) {
+    var c = null;
+    for (var i = 0; i < cases.length; i++) if (cases[i].id === caseId) c = cases[i];
+    if (!c) { renderNotFound(); return; }
+    var s = sectionById(c.section);
+    var sameSection = casesIn(c.section);
+    var idx = sameSection.indexOf(c);
+    var prev = sameSection[idx - 1];
+    var next = sameSection[idx + 1];
+
+    var photos = c.photos.length
+      ? c.photos.map(function (p, i) {
+          return '<figure class="photo" data-index="' + i + '">' +
+            '<img src="' + esc(p.src) + '" alt="' + esc(p.label || c.code) + '" loading="lazy" data-fallback="1">' +
+            '<figcaption><span class="ph-n">' + (i + 1) + '</span>' + esc(p.label || ("صورة " + (i + 1))) + '</figcaption>' +
+          '</figure>';
+        }).join("")
+      : '<div class="empty small"><b>مفيش صور مضافة</b><p>حط الصور في فولدر <code>' + esc(c.dir) + '</code> واكتب أسماءها في <code>data.js</code>.</p></div>';
+
+    function field(label, value) {
+      if (!value) return "";
+      return '<div class="field"><dt>' + esc(label) + '</dt><dd>' + esc(value) + '</dd></div>';
+    }
+
+    app.innerHTML = '' +
+      '<nav class="crumbs"><a href="#/">الرئيسية</a><span>/</span><a href="#/' + esc(c.section) + '">' + esc(s.ar) + '</a><span>/</span><b>' + esc(c.code) + '</b></nav>' +
+      '<section class="page-head case-head">' +
+        '<p class="eyebrow">' + esc(s.en) + ' · ' + esc(s.ar) + '</p>' +
+        '<h1>' + esc(c.code) + '</h1>' +
+        '<p class="page-sub">' + esc(metaLine(c)) + '</p>' +
+      '</section>' +
+      '<div class="case-layout">' +
+        '<dl class="case-fields">' +
+          field("الشكوى", c.complaint) +
+          field("التاريخ المرضي", c.history) +
+          field("التشخيص", c.diagnosis) +
+          (c.treatment.length
+            ? '<div class="field"><dt>خطة العلاج</dt><dd><ol>' + c.treatment.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join("") + '</ol></dd></div>'
+            : "") +
+          field("ملاحظات", c.notes) +
+        '</dl>' +
+        '<div class="case-gallery">' +
+          '<h2 class="gal-title">الصور <small>(' + c.photos.length + ')</small></h2>' +
+          '<div class="photo-grid">' + photos + '</div>' +
+        '</div>' +
+      '</div>' +
+      '<nav class="case-nav">' +
+        (prev ? '<a href="#/' + esc(prev.section) + '/' + esc(prev.id) + '">› ' + esc(prev.code) + '</a>' : '<span></span>') +
+        '<a class="up" href="#/' + esc(c.section) + '">كل حالات ' + esc(s.ar) + '</a>' +
+        (next ? '<a href="#/' + esc(next.section) + '/' + esc(next.id) + '">' + esc(next.code) + ' ‹</a>' : '<span></span>') +
+      '</nav>';
+
+    bindThumbs();
+    bindLightbox(c);
+  }
+
+  function renderAll() {
+    app.innerHTML = '' +
+      '<nav class="crumbs"><a href="#/">الرئيسية</a><span>/</span><b>كل الحالات</b></nav>' +
+      '<section class="page-head"><h1>كل الحالات</h1><p class="page-count">' + cases.length + ' حالة في ' + sections.length + ' أقسام</p></section>' +
+      (cases.length
+        ? '<div class="case-list">' + cases.slice().reverse().map(caseCard).join("") + '</div>'
+        : '<div class="empty"><b>مفيش حالات لسه</b><p>أضف أول حالة من ملف <code>data.js</code>.</p></div>');
+    bindThumbs();
+  }
+
+  function renderNotFound() {
+    app.innerHTML = '<div class="empty"><b>الصفحة مش موجودة</b><p>يمكن اللينك قديم أو الحالة اتشالت.</p><a class="btn" href="#/">رجوع للرئيسية</a></div>';
+  }
+
+  /* ----------------------------- صور ناقصة ----------------------------- */
+  function bindThumbs() {
+    var imgs = app.querySelectorAll("img[data-fallback]");
+    for (var i = 0; i < imgs.length; i++) {
+      imgs[i].addEventListener("error", function () {
+        var box = this.parentNode;
+        this.remove();
+        if (box && !box.querySelector(".thumb-empty")) {
+          var s = document.createElement("span");
+          s.className = "thumb-empty";
+          s.textContent = "الصورة مش موجودة";
+          box.appendChild(s);
+        }
+      });
+    }
+  }
+
+  /* ----------------------------- عارض الصور ----------------------------- */
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbCap = document.getElementById("lbCap");
+  var current = [], at = 0;
+
+  function bindLightbox(c) {
+    current = c.photos;
+    var figs = app.querySelectorAll(".photo");
+    for (var i = 0; i < figs.length; i++) {
+      figs[i].addEventListener("click", function () {
+        at = parseInt(this.getAttribute("data-index"), 10) || 0;
+        showLightbox();
+      });
+    }
+  }
+  function showLightbox() {
+    if (!current.length) return;
+    var p = current[at];
+    lbImg.src = p.src;
+    lbImg.alt = p.label || "";
+    lbCap.textContent = (at + 1) + " / " + current.length + (p.label ? " — " + p.label : "");
+    lb.hidden = false;
+    document.body.classList.add("locked");
+  }
+  function hideLightbox() {
+    lb.hidden = true;
+    document.body.classList.remove("locked");
+  }
+  function step(d) {
+    if (!current.length) return;
+    at = (at + d + current.length) % current.length;
+    showLightbox();
+  }
+  document.getElementById("lbClose").addEventListener("click", hideLightbox);
+  document.getElementById("lbPrev").addEventListener("click", function () { step(-1); });
+  document.getElementById("lbNext").addEventListener("click", function () { step(1); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) hideLightbox(); });
+  document.addEventListener("keydown", function (e) {
+    if (lb.hidden) return;
+    if (e.key === "Escape") hideLightbox();
+    if (e.key === "ArrowLeft") step(1);
+    if (e.key === "ArrowRight") step(-1);
+  });
+
+  /* ----------------------------- الراوتر ----------------------------- */
+  function route() {
+    hideLightbox();
+    if (!unlocked()) { renderGate(); return; }
+    var h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+    var parts = h.split("/").filter(Boolean);
+    if (parts.length === 0) renderHome();
+    else if (parts[0] === "all") renderAll();
+    else if (parts.length === 1) renderSection(parts[0]);
+    else renderCase(parts[0], parts[1]);
+    window.scrollTo(0, 0);
+  }
+
+  window.addEventListener("hashchange", route);
+  route();
+})();
+
+</script>
+</body>
+</html>
